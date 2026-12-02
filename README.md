@@ -1,124 +1,59 @@
 <div align="center">
 
-# CSS Flag — Flag of Laos
+# Pure CSS Flag of Laos
 
-**A pixel-perfect recreation of the national flag of Laos — built with pure CSS and three nested `<div>` elements.**
+**Pixel-Accurate Geometric National Flag Built Strictly with 3 HTML Elements & CSS**
 
-[![Live Demo](https://img.shields.io/badge/🌐%20Live%20Demo-Visit%20Site-002868?style=for-the-badge)](https://css-flag-laos.vercel.app/)
-[![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
-[![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
-[![Vercel](https://img.shields.io/badge/Deployed%20on-Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://vercel.com/)
+<p align="center">
+[![Live](https://img.shields.io/badge/Live-css--flag.coldempire.de-ef4444?style=flat-square&logo=vercel)](https://css-flag.coldempire.de) ![Pure CSS](https://img.shields.io/badge/Pure_CSS-1572B6?style=flat-square&logo=css3&logoColor=white) ![Zero Assets](https://img.shields.io/badge/Assets-Zero_Images_%2F_Zero_SVG-10b981?style=flat-square)
+</p>
+
+<p align="center"><a href="https://css-flag.coldempire.de"><strong>🚀 Launch Live Deployment → css-flag.coldempire.de</strong></a></p>
 
 </div>
 
 ---
 
-## 🔗 Live Demo
+## Overview
 
-> 🌐 **[https://css-flag-laos.vercel.app/](https://css-flag-laos.vercel.app/)**
+A minimalist CSS positioning and geometry study reproducing the exact proportions and typography layout of the Flag of Laos using only CSS positioning, border-radius, and cascade specificity—without any images or SVG files.
 
----
+## Key Highlights
 
-## 📖 Overview
+- **Strict Geometric Accuracy**: Uses relative/absolute positioning and circular center disk alignment.
+- **Zero External Media**: Pure HTML5 + CSS3 implementation compared directly against `goal.png`.
 
-This project is a **pure CSS challenge** — recreating the flag of Laos using only three nested `<div>` elements and CSS selectors. No images, no SVG, no extra classes or IDs.
+## Tech Stack
 
-The flag is rendered at **900×600px**, centered on screen, and consists of:
-- 🔴 Two horizontal **red bands** (top and bottom)
-- 🔵 One wide **blue band** in the center
-- ⚪ A **white circle** centered on the blue band
+| Layer | Technologies |
+| :--- | :--- |
+| **Core** | Semantic HTML5 & Pure CSS3 Positioning |
+| **Deployment** | Vercel (`css-flag.coldempire.de`) |
 
-> 🎯 **The challenge:** Produce the exact result using only CSS combinators and selectors on the existing HTML structure — without modifying the HTML.
+## Repository Structure
 
----
-
-## 🏁 Flag Composition
-
-| Layer | CSS Selector | Visual |
-|---|---|---|
-| Outer `div` | `.flag` | 🔴 Red background (`#CE1126`), 900×600px |
-| Middle `div` | `.flag > div` | 🔵 Blue band (`#002868`), absolutely positioned |
-| Inner `div` | `.flag > div div` | ⚪ White circle via `border-radius: 50%` |
-
----
-
-## ⚙️ Tech Stack
-
-| Technology | Role |
-|---|---|
-| ![HTML5](https://img.shields.io/badge/-HTML5-E34F26?logo=html5&logoColor=white&style=flat-square) | Three nested `<div>` elements — the only markup |
-| ![CSS3](https://img.shields.io/badge/-CSS3-1572B6?logo=css3&logoColor=white&style=flat-square) | Colors, positioning, and `border-radius` |
-
----
-
-## 📂 Project Structure
-
-```
+```text
 css-flag-laos/
-├── index.html        — Flag page with your CSS solution
-├── solution.html     — Reference implementation
-└── goal.png          — Target visual to replicate
+├── README.md
+├── goal.png
+├── index.html
+├── project_overview.md
+└── solution.html
 ```
 
----
-
-## 🚀 Getting Started
-
-No build step. No dependencies. Just open in a browser.
+## Quick Start
 
 ```bash
-# Clone the repository
 git clone https://github.com/SAPTARSHI-coder/css-flag-laos.git
-
-# Open in browser
+cd css-flag-laos
 open index.html
 ```
-
-Or simply visit the **[live deployment ↗](https://css-flag-laos.vercel.app/)**.
-
----
-
-## 🧠 Key CSS Concepts
-
-| Concept | Usage |
-|---|---|
-| `position: relative` / `position: absolute` | Layering the flag bands and circle |
-| `border-radius: 50%` | Rendering a circle from a `<div>` |
-| **Child combinator** (` > `) | Targeting `.flag > div`, `.flag > div div` |
-| **CSS Specificity** | Overriding styles without classes or IDs |
-
----
-
-## 🎨 Color Palette
-
-<table>
-  <tr>
-    <td><img src="https://placehold.co/20x20/CE1126/CE1126.png"/></td>
-    <td><strong>Red</strong> — <code>#CE1126</code></td>
-    <td>Top and bottom bands</td>
-  </tr>
-  <tr>
-    <td><img src="https://placehold.co/20x20/002868/002868.png"/></td>
-    <td><strong>Blue</strong> — <code>#002868</code></td>
-    <td>Center horizontal band</td>
-  </tr>
-  <tr>
-    <td><img src="https://placehold.co/20x20/FFFFFF/CCCCCC.png"/></td>
-    <td><strong>White</strong> — <code>#FFFFFF</code></td>
-    <td>Centered circle</td>
-  </tr>
-</table>
-
----
-
-## 📸 Preview
-
-![Flag of Laos — Goal](./goal.png)
 
 ---
 
 <div align="center">
-
-Made with ❤️ and pure CSS 
-
+  Built by <a href="https://saptarshisadhu.in"><strong>Saptarshi Sadhu</strong></a> ·
+  <a href="https://github.com/SAPTARSHI-coder">GitHub</a> ·
+  <a href="https://orcid.org/0009-0009-7505-1973">ORCID</a> ·
+  <a href="https://www.linkedin.com/in/saptarshi-sadhu/">LinkedIn</a>
 </div>
